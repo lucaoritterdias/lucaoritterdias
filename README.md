@@ -1,6 +1,7 @@
-Hi, I'm Lucas Ritter Dias
+### Hi, I'm Lucas Ritter Dias 👋
 
-CTO at @Polvor-Tecnologia-e-Software
-Building @Gestor-de-Agencias
-Bachelor's in Systems Analysis and Development — UNISINOS
-Postgraduate student in Information Security and Software Engineering - UNIASSELVI
+CTO at [@Polvor-Tecnologia-e-Software](https://github.com/Polvor-Tecnologia-e-Software)<br>
+Building [@Gestor-de-Agencias](https://github.com/Gestor-de-Agencias)<br>
+Bachelor's in Systems Analysis and Development — UNISINOS<br>
+Postgraduate student in Information Security and Software Engineering — UNIASSELVI<br>
+Blog: [lucasritterdias.com.br](https://lucasritterdias.com.br)
